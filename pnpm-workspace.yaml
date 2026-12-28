@@ -1,0 +1,6 @@
+# Security floors for transitive packages whose parents still pin a vulnerable range.
+overrides:
+  # changesets and nuxt devtools / node-pre-gyp (dev and build only) pin old ranges
+  'minimatch@>=9': ^11.0.8
+  'semver@7': ^7.8.6
+  tar: ^8.0.2
