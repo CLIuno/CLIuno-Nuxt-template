@@ -1,3 +1,6 @@
+allowBuilds:
+  esbuild: true
+
 # Security floors for transitive packages whose parents still pin a vulnerable range.
 overrides:
   # changesets and nuxt devtools / node-pre-gyp (dev and build only) pin old ranges
