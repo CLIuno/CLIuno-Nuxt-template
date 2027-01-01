@@ -7,3 +7,6 @@ overrides:
   'minimatch@>=9': ^11.0.8
   'semver@7': ^7.8.6
   tar: ^8.0.2
+  # nitropack (local dev https and file globbing) pins old ranges
+  'glob@>=9': ^15.0.14
+  node-forge: ^1.5.0
